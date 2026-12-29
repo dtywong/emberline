@@ -15,6 +15,7 @@ Click **Take Flight** or press **Enter** to start. The jet flies a gentle patrol
 | Afterburner | Hold the left mouse button. | Hold **Boost**. |
 | Fire a missile | Right-click or press **F**. | Tap **Fire**. |
 | Change view | Press **Space** to cycle through all three views, or select one in the top bar. | Select a view in the top bar. |
+| Change time of day | Press **T** or click the lighting button in the lower-right corner. | Tap the lighting button in the lower-right corner. |
 | Toggle sound | Click **Sound** or press **M**. | Tap **Sound**. |
 
 You can fire while holding the afterburner. The jet carries four missiles, and each rail reloads a few seconds after firing. Sound is off by default.
@@ -39,3 +40,18 @@ You can fire while holding the afterburner. The jet carries four missiles, and e
 
 ![Missile impact on water with a splash column and widening foam rings](05-water-impact.png)
 
+## Time of day
+
+The sun slowly sinks as you fly. Press **T** or select the lighting button in the lower-right corner to cycle through **Golden Hour**, **Afterglow**, and **Blue Hour**. As the light fades, the aircraft's navigation lights and cockpit backlighting come on, and village windows begin to glow.
+
+### Golden Hour
+
+![Golden sun and warm light on the lake district](lighting-golden.png)
+
+### Afterglow
+
+![Low sun below purple-red clouds over the lake district](lighting-afterglow.png)
+
+### Blue Hour
+
+![Deep blue twilight with red and green navigation lights on the jet](lighting-blue.png)
